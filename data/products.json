@@ -26,7 +26,7 @@
       "title": "أشياء بتفرق في يومك",
       "text": "صوتيات وإكسسوارات مختارة بعناية، توصيل لكل المحافظات والدفع عند الاستلام.",
       "cta": "اتفرج على العروض",
-      "image": "assets/img/earbuds.svg",
+      "image": "assets/img/products/hero.jpg",
       "badge": "خصم لحد ٣٠٪"
     },
     "trust": [
@@ -51,22 +51,22 @@
     {
       "id": "audio",
       "name": "صوتيات",
-      "image": "assets/img/earbuds.svg"
+      "image": "assets/img/products/cat-audio.jpg"
     },
     {
       "id": "power",
       "name": "شواحن وإضاءة",
-      "image": "assets/img/charger.svg"
+      "image": "assets/img/products/cat-power.jpg"
     },
     {
       "id": "watches",
       "name": "ساعات",
-      "image": "assets/img/watch.svg"
+      "image": "assets/img/products/cat-watches.jpg"
     },
     {
       "id": "accessories",
       "name": "إكسسوارات",
-      "image": "assets/img/bag.svg"
+      "image": "assets/img/products/cat-accessories.jpg"
     }
   ],
   "products": [
@@ -80,11 +80,11 @@
       "reviews": 214,
       "badge": "الأكثر مبيعاً",
       "bestseller": true,
-      "image": "assets/img/earbuds.svg",
+      "image": "assets/img/products/earbuds.jpg",
       "gallery": [
-        "assets/img/earbuds.svg",
-        "assets/img/earbuds-2.svg",
-        "assets/img/earbuds-3.svg"
+        "assets/img/products/earbuds.jpg",
+        "assets/img/products/earbuds-2.jpg",
+        "assets/img/products/earbuds-3.jpg"
       ],
       "tagline": "صوت متوازن في حجم يدخل الجيب",
       "description": "سماعات لاسلكية بعلبة شحن صغيرة تدخل جيب البنطلون. الصوت متوازن، والميكروفون واضح في المكالمات، ولمسة واحدة توقف وتشغّل.",
@@ -112,11 +112,11 @@
       "rating": 4.4,
       "reviews": 96,
       "badge": "",
-      "image": "assets/img/watch.svg",
+      "image": "assets/img/products/watch.jpg",
       "gallery": [
-        "assets/img/watch.svg",
-        "assets/img/watch-2.svg",
-        "assets/img/watch-3.svg"
+        "assets/img/products/watch.jpg",
+        "assets/img/products/watch-2.jpg",
+        "assets/img/products/watch-3.jpg"
       ],
       "tagline": "واجهة نظيفة وسوار جلد",
       "description": "ساعة بوجه بسيط بدون أرقام مزدحمة، وسوار جلد طبيعي يلين مع الوقت. مناسبة لكل يوم، وتلبس مع أي حاجة.",
@@ -145,11 +145,11 @@
       "reviews": 188,
       "badge": "الأكثر مبيعاً",
       "bestseller": true,
-      "image": "assets/img/lamp.svg",
+      "image": "assets/img/products/lamp.jpg",
       "gallery": [
-        "assets/img/lamp.svg",
-        "assets/img/lamp-2.svg",
-        "assets/img/lamp-3.svg"
+        "assets/img/products/lamp.jpg",
+        "assets/img/products/lamp-2.jpg",
+        "assets/img/products/lamp-3.jpg"
       ],
       "tagline": "ضوء دافئ يشتغل بدون سلك",
       "description": "مصباح صغير ببطارية داخلية وثلاث درجات إضاءة. يتنقل بين المكتب وجانب السرير، ويتشحن بكابل USB-C.",
@@ -177,11 +177,11 @@
       "rating": 4.3,
       "reviews": 61,
       "badge": "",
-      "image": "assets/img/wallet.svg",
+      "image": "assets/img/products/wallet.jpg",
       "gallery": [
-        "assets/img/wallet.svg",
-        "assets/img/wallet-2.svg",
-        "assets/img/wallet-3.svg"
+        "assets/img/products/wallet.jpg",
+        "assets/img/products/wallet-2.jpg",
+        "assets/img/products/wallet-3.jpg"
       ],
       "tagline": "أربع بطاقات وحجم صغير",
       "description": "حافظة من الجلد المدبوغ تشيل أربع بطاقات وورقة أو اتنين، وتدخل الجيب بسهولة.",
@@ -210,11 +210,11 @@
       "reviews": 142,
       "badge": "الأكثر مبيعاً",
       "bestseller": true,
-      "image": "assets/img/speaker.svg",
+      "image": "assets/img/products/speaker.jpg",
       "gallery": [
-        "assets/img/speaker.svg",
-        "assets/img/speaker-2.svg",
-        "assets/img/speaker-3.svg"
+        "assets/img/products/speaker.jpg",
+        "assets/img/products/speaker-2.jpg",
+        "assets/img/products/speaker-3.jpg"
       ],
       "tagline": "صوت أكبر من حجمه",
       "description": "مكبر صوت صغير بصوت واضح وباس معقول، مقاوم لرشاش الماء، ويشتغل حوالي عشر ساعات في الشحنة.",
@@ -242,11 +242,11 @@
       "rating": 4.2,
       "reviews": 39,
       "badge": "جديد",
-      "image": "assets/img/stand.svg",
+      "image": "assets/img/products/stand.jpg",
       "gallery": [
-        "assets/img/stand.svg",
-        "assets/img/stand-2.svg",
-        "assets/img/stand-3.svg"
+        "assets/img/products/stand.jpg",
+        "assets/img/products/stand-2.jpg",
+        "assets/img/products/stand-3.jpg"
       ],
       "tagline": "خشب طبيعي بزاوية مريحة",
       "description": "حامل من الخشب الصلب بزاوية مناسبة لمكالمات الفيديو، ويشيل الموبايل أفقي ورأسي.",
@@ -270,11 +270,11 @@
       "rating": 4.6,
       "reviews": 173,
       "badge": "",
-      "image": "assets/img/charger.svg",
+      "image": "assets/img/products/charger.jpg",
       "gallery": [
-        "assets/img/charger.svg",
-        "assets/img/charger-2.svg",
-        "assets/img/charger-3.svg"
+        "assets/img/products/charger.jpg",
+        "assets/img/products/charger-2.jpg",
+        "assets/img/products/charger-3.jpg"
       ],
       "tagline": "حط الموبايل وخلاص",
       "description": "شاحن لاسلكي بقوة ١٥ واط وقاعدة غير قابلة للانزلاق، يشتغل مع أي موبايل يدعم الشحن اللاسلكي.",
@@ -299,11 +299,11 @@
       "reviews": 57,
       "badge": "الأكثر مبيعاً",
       "bestseller": true,
-      "image": "assets/img/bag.svg",
+      "image": "assets/img/products/bag.jpg",
       "gallery": [
-        "assets/img/bag.svg",
-        "assets/img/bag-2.svg",
-        "assets/img/bag-3.svg"
+        "assets/img/products/bag.jpg",
+        "assets/img/products/bag-2.jpg",
+        "assets/img/products/bag-3.jpg"
       ],
       "tagline": "لليوم الواحد والسفر القصير",
       "description": "حقيبة ظهر من قماش مقاوم للماء بجيبة لابتوب ١٤ بوصة وجيبة صغيرة قدام. خفيفة ومريحة على الكتف.",
