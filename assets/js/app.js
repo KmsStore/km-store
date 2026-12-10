@@ -115,13 +115,11 @@
     if (h) h.innerHTML =
       '<div class="hero-inner">' +
         '<div class="hero-copy">' +
-          '<span class="hero-eyebrow">' + esc(hero.eyebrow || "") + "</span>" +
           "<h1>" + esc(hero.title || s.tagline) + "</h1>" +
           "<p>" + esc(hero.text || "") + "</p>" +
-          '<a class="hero-cta" href="' + esc(hero.cta_href || "#deals") + '">' + esc(hero.cta || "اتفرج") + ICON.arrow + "</a>" +
+          '<a class="hero-cta" href="' + esc(hero.cta_href || "#all-sec") + '">' + esc(hero.cta || "اتفرج على المنتجات") + ICON.arrow + "</a>" +
         "</div>" +
         '<div class="hero-media">' +
-          (hero.badge ? '<div class="hero-discount">' + esc(hero.badge) + "</div>" : "") +
           '<div class="hero-shot"><img src="' + esc(hero.image || DATA.products[0].image) + '" alt="" width="600" height="600"></div>' +
         "</div>" +
       "</div>";
@@ -134,15 +132,6 @@
         "<b>" + esc(c.name) + " · " + n + "</b></a>";
     }).join("");
 
-    var deals = DATA.products.filter(function (p) { return discount(p) > 0; })
-      .sort(function (a, b) { return discount(b) - discount(a); });
-    var dHost = document.getElementById("deals");
-    if (dHost) dHost.innerHTML = '<div class="row">' + gridHTML(deals) + "</div>";
-
-    var best = DATA.products.filter(function (p) { return p.bestseller; });
-    var bHost = document.getElementById("best");
-    if (bHost) bHost.innerHTML = '<div class="grid">' + gridHTML(best) + "</div>";
-
     var all = document.getElementById("all");
     var count = document.querySelector("[data-count]");
     function paint(q) {
@@ -150,10 +139,6 @@
       if (all) all.innerHTML = list.length ? '<div class="grid">' + gridHTML(list) + "</div>"
         : '<p class="empty">مفيش نتائج للبحث ده. جرّب كلمة تانية أو <a href="index.html">شوف كل المنتجات</a>.</p>';
       if (count) count.textContent = countLabel(list.length);
-      ["deals-sec", "best-sec"].forEach(function (id) {
-        var el = document.getElementById(id);
-        if (el) el.style.display = q ? "none" : "";
-      });
     }
     var input = document.getElementById("q");
     if (input) {

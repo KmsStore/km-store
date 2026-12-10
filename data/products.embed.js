@@ -25,12 +25,10 @@ window.__SHOP_DATA__ = {
     "preview_banner_text": "نسخة معاينة — المنتجات والأسعار والصور أمثلة للعرض",
     "announcement": "توصيل لكل المحافظات · الدفع عند الاستلام · استبدال خلال ١٤ يوم",
     "hero": {
-      "eyebrow": "عروض الأسبوع",
       "title": "أشياء بتفرق في يومك",
       "text": "صوتيات وإكسسوارات مختارة بعناية، توصيل لكل المحافظات والدفع عند الاستلام.",
-      "cta": "اتفرج على العروض",
-      "image": "assets/img/products/hero.jpg",
-      "badge": "خصم لحد ٣٠٪"
+      "cta": "اتفرج على المنتجات",
+      "image": "assets/img/products/hero.jpg"
     },
     "trust": [
       {
@@ -48,7 +46,8 @@ window.__SHOP_DATA__ = {
         "title": "استبدال ١٤ يوم",
         "text": "لو المنتج مش مناسب"
       }
-    ]
+    ],
+    "placeholder_notes": {}
   },
   "categories": [
     {
@@ -79,8 +78,7 @@ window.__SHOP_DATA__ = {
       "category": "audio",
       "price": 1850,
       "old_price": 2650,
-      "badge": "الأكثر مبيعاً",
-      "bestseller": true,
+      "badge": "",
       "image": "assets/img/products/earbuds.jpg",
       "gallery": [
         "assets/img/products/earbuds.jpg",
@@ -140,8 +138,7 @@ window.__SHOP_DATA__ = {
       "category": "power",
       "price": 950,
       "old_price": 1290,
-      "badge": "الأكثر مبيعاً",
-      "bestseller": true,
+      "badge": "",
       "image": "assets/img/products/lamp.jpg",
       "gallery": [
         "assets/img/products/lamp.jpg",
@@ -201,8 +198,7 @@ window.__SHOP_DATA__ = {
       "category": "audio",
       "price": 1600,
       "old_price": 1950,
-      "badge": "الأكثر مبيعاً",
-      "bestseller": true,
+      "badge": "",
       "image": "assets/img/products/speaker.jpg",
       "gallery": [
         "assets/img/products/speaker.jpg",
@@ -284,8 +280,7 @@ window.__SHOP_DATA__ = {
       "category": "accessories",
       "price": 1350,
       "old_price": 1750,
-      "badge": "الأكثر مبيعاً",
-      "bestseller": true,
+      "badge": "",
       "image": "assets/img/products/bag.jpg",
       "gallery": [
         "assets/img/products/bag.jpg",
