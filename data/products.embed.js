@@ -41,7 +41,7 @@ window.__SHOP_DATA__ = {
       {
         "icon": "cash",
         "title": "دفع عند الاستلام",
-        "text": "أو أونلاين بـ Paymob"
+        "text": "تدفع لما الأوردر يوصلك"
       },
       {
         "icon": "return",
