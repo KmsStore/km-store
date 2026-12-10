@@ -248,7 +248,6 @@ ul{padding:0;list-style:none}
 .btn-pay{background:var(--bg);border:1px solid var(--line-2);color:var(--ink);padding:0 14px}
 .btn-pay:hover{background:var(--bg-soft)}
 .btn-pay[disabled]{opacity:.5;cursor:not-allowed;border-style:dashed}
-.pay-note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.6}
 
 /* ---------- عناصر مساعدة ---------- */
 .page-head{padding:14px 0 6px}

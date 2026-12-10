@@ -237,7 +237,6 @@
         '<div class="price-box"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span>" +
           (d ? '<span class="price-old">' + fmt(p.old_price) + "</span><span class=\"save\">وفّر <span dir=\"ltr\">" + d + "%</span></span>" : "") + "</div>" +
         (p.description ? '<p class="pdp-desc">' + esc(p.description) + "</p>" : "") +
-        (pay ? "" : '<p class="pay-note">الدفع الإلكتروني هيتضاف قبل التشغيل. اطلب على واتساب دلوقتي.</p>') +
         (specs ? '<div class="specs"><h2>المواصفات</h2><dl>' + specs + "</dl></div>" : "") +
         '<div class="pdp-trust">' + trust + "</div>" +
       "</div>";
@@ -258,8 +257,7 @@
           (d ? '<span class="old">' + fmt(p.old_price) + "</span>" : "") + "</div>" +
         '<div class="buybar-actions">' +
           '<a class="btn btn-wa" href="' + esc(waLink(p)) + '" target="_blank" rel="noopener">' + ICON.wa + "اطلب على واتساب</a>" +
-          (pay ? '<a class="btn btn-pay" href="' + esc(pay) + '" target="_blank" rel="noopener">ادفع</a>'
-               : '<button class="btn btn-pay" type="button" disabled title="هيتضاف قبل التشغيل">ادفع</button>') +
+          (pay ? '<a class="btn btn-pay" href="' + esc(pay) + '" target="_blank" rel="noopener">ادفع</a>' : "") +
         "</div></div>" +
         '';
     }
