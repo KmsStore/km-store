@@ -63,9 +63,8 @@
 
   /* ---------- كروت ---------- */
   function ratingHTML(p) {
-    if (!p.rating) return "";
-    return '<div class="rating">' + ICON.star + "<b>" + Number(p.rating).toFixed(1) + "</b>" +
-      (p.reviews ? "<span>(" + fmt(p.reviews) + ")</span>" : "") + "</div>";
+    var c = catName(p.category);
+    return c ? '<div class="cat-line">' + esc(c) + "</div>" : "";
   }
   function priceHTML(p, small) {
     var d = discount(p);
@@ -217,9 +216,6 @@
     if (md) md.setAttribute("content", p.name + " — " + (p.tagline || "") + " " + money(p.price));
 
     var d = discount(p), gallery = (p.gallery && p.gallery.length ? p.gallery : [p.image]);
-    var stars = "";
-    var r = Math.round((p.rating || 0) * 2) / 2;
-    for (var i = 1; i <= 5; i++) stars += '<span class="' + (i <= r ? "" : "off") + '">' + ICON.star + "</span>";
 
     var specs = (p.specs || []).map(function (sp) {
       return '<div class="spec-row"><dt>' + esc(sp.label) + "</dt><dd>" + esc(sp.value) + "</dd></div>";
@@ -238,9 +234,6 @@
         '<div class="pdp-cat">' + esc(catName(p.category)) + "</div>" +
         '<h1 class="pdp-title">' + esc(p.name) + "</h1>" +
         (p.tagline ? '<p class="pdp-tag">' + esc(p.tagline) + "</p>" : "") +
-        '<div class="rating-block"><span class="stars">' + stars + "</span><b>" + Number(p.rating || 0).toFixed(1) + "</b>" +
-          (p.reviews ? '<span>(' + fmt(p.reviews) + " تقييم)</span>" : "") +
-          '<span class="dot"></span><span class="stock">متوفر</span></div>' +
         '<div class="price-box"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span>" +
           (d ? '<span class="price-old">' + fmt(p.old_price) + "</span><span class=\"save\">وفّر <span dir=\"ltr\">" + d + "%</span></span>" : "") + "</div>" +
         (p.description ? '<p class="pdp-desc">' + esc(p.description) + "</p>" : "") +
