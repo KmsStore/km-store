@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="رسم توضيحي لسماعات لاسلكية">
+  <rect width="800" height="800" fill="#EDE7DC"/>
+  <ellipse cx="400" cy="650" rx="165" ry="18" fill="#1A1815" opacity=".07"/>
+  <g fill="#F6F2EA" stroke="#1A1815" stroke-opacity=".72" stroke-width="6" stroke-linejoin="round">
+    <rect x="322" y="336" width="32" height="98" rx="16"/>
+    <circle cx="338" cy="316" r="37"/>
+    <rect x="446" y="336" width="32" height="98" rx="16"/>
+    <circle cx="462" cy="316" r="37"/>
+  </g>
+  <g fill="#F6F2EA" stroke="#1A1815" stroke-opacity=".72" stroke-width="6" stroke-linejoin="round">
+    <rect x="252" y="434" width="296" height="196" rx="60"/>
+    <path d="M252 492h296"/>
+  </g>
+  <circle cx="400" cy="536" r="8" fill="#1A1815" opacity=".45"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="رسم توضيحي لمصباح مكتب"><rect width="800" height="800" fill="#EADCCF"/><g transform="translate(400 400) scale(1.42) translate(-400 -400)">
+  <path d="M446 502h108l58 118H388z" fill="#1A1815" opacity=".05"/>
+  <ellipse cx="400" cy="622" rx="150" ry="18" fill="#1A1815" opacity=".07"/>
+  <g fill="none" stroke="#1A1815" stroke-opacity=".72" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="600" rx="88" ry="18" fill="#F8F1E9"/>
+    <path d="M400 590V452"/>
+    <path d="M400 452l92-44"/>
+  </g>
+  <circle cx="400" cy="452" r="9" fill="#F8F1E9" stroke="#1A1815" stroke-opacity=".72" stroke-width="6"/>
+  <path d="M462 392h72l40 108H422z" fill="#F8F1E9" stroke="#1A1815" stroke-opacity=".72" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M422 500h152" stroke="#1A1815" stroke-opacity=".55" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="400" cy="600" r="9" fill="#1A1815" opacity=".45"/>
+</g></svg>
