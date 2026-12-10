@@ -23,10 +23,9 @@ window.__SHOP_DATA__ = {
     },
     "preview_banner": false,
     "preview_banner_text": "نسخة معاينة — المنتجات والأسعار والصور أمثلة للعرض",
-    "announcement": "توصيل لكل المحافظات · الدفع عند الاستلام · استبدال خلال ١٤ يوم",
     "hero": {
       "title": "أشياء بتفرق في يومك",
-      "text": "صوتيات وإكسسوارات مختارة بعناية، توصيل لكل المحافظات والدفع عند الاستلام.",
+      "text": "صوتيات وإكسسوارات.",
       "cta": "اتفرج على المنتجات",
       "image": "assets/img/products/hero.jpg"
     },
@@ -77,8 +76,6 @@ window.__SHOP_DATA__ = {
       "name": "سماعات لاسلكية صغيرة",
       "category": "audio",
       "price": 1850,
-      "old_price": 2650,
-      "badge": "",
       "image": "assets/img/products/earbuds.jpg",
       "gallery": [
         "assets/img/products/earbuds.jpg",
@@ -107,8 +104,6 @@ window.__SHOP_DATA__ = {
       "name": "ساعة يد بسيطة",
       "category": "watches",
       "price": 2400,
-      "old_price": 3200,
-      "badge": "",
       "image": "assets/img/products/watch.jpg",
       "gallery": [
         "assets/img/products/watch.jpg",
@@ -137,8 +132,6 @@ window.__SHOP_DATA__ = {
       "name": "مصباح مكتب قابل للشحن",
       "category": "power",
       "price": 950,
-      "old_price": 1290,
-      "badge": "",
       "image": "assets/img/products/lamp.jpg",
       "gallery": [
         "assets/img/products/lamp.jpg",
@@ -167,8 +160,6 @@ window.__SHOP_DATA__ = {
       "name": "حافظة بطاقات جلدية",
       "category": "accessories",
       "price": 420,
-      "old_price": 590,
-      "badge": "",
       "image": "assets/img/products/wallet.jpg",
       "gallery": [
         "assets/img/products/wallet.jpg",
@@ -197,8 +188,6 @@ window.__SHOP_DATA__ = {
       "name": "مكبر صوت محمول",
       "category": "audio",
       "price": 1600,
-      "old_price": 1950,
-      "badge": "",
       "image": "assets/img/products/speaker.jpg",
       "gallery": [
         "assets/img/products/speaker.jpg",
@@ -227,8 +216,6 @@ window.__SHOP_DATA__ = {
       "name": "حامل هاتف من الخشب",
       "category": "accessories",
       "price": 380,
-      "old_price": 0,
-      "badge": "جديد",
       "image": "assets/img/products/stand.jpg",
       "gallery": [
         "assets/img/products/stand.jpg",
@@ -253,8 +240,6 @@ window.__SHOP_DATA__ = {
       "name": "شاحن لاسلكي دائري",
       "category": "power",
       "price": 690,
-      "old_price": 890,
-      "badge": "",
       "image": "assets/img/products/charger.jpg",
       "gallery": [
         "assets/img/products/charger.jpg",
@@ -279,8 +264,6 @@ window.__SHOP_DATA__ = {
       "name": "حقيبة ظهر خفيفة",
       "category": "accessories",
       "price": 1350,
-      "old_price": 1750,
-      "badge": "",
       "image": "assets/img/products/bag.jpg",
       "gallery": [
         "assets/img/products/bag.jpg",

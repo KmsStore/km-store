@@ -67,16 +67,11 @@
     return c ? '<div class="cat-line">' + esc(c) + "</div>" : "";
   }
   function priceHTML(p, small) {
-    var d = discount(p);
-    return '<div class="price"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span>" +
-      (d ? '<span class="price-old">' + fmt(p.old_price) + "</span>" : "") + "</div>";
+    return '<div class="price"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span></div>";
   }
   function cardHTML(p) {
-    var d = discount(p);
-    var badge = d ? '<span class="badge">خصم <span dir="ltr">' + d + "%</span></span>"
-      : (p.badge ? '<span class="badge badge--ink">' + esc(p.badge) + "</span>" : "");
     return '<a class="card" href="product.html?id=' + encodeURIComponent(p.id) + '">' +
-      '<div class="card-media">' + badge +
+      '<div class="card-media">' +
         '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" width="400" height="400">' +
       "</div>" +
       '<div class="card-body">' +
@@ -94,7 +89,6 @@
         '<img class="logo-img logo-img-dark" src="assets/img/logo-mark-white.svg" alt="" width="44" height="28">' +
         '<span class="logo-name">' + esc(s.name) + "</span>";
     });
-    document.querySelectorAll("[data-announce]").forEach(function (el) { el.textContent = s.announcement || ""; });
     document.querySelectorAll("[data-wa-link]").forEach(function (el) {
       el.href = "https://wa.me/" + String(s.whatsapp_number || "").replace(/\D/g, "");
     });
@@ -219,8 +213,7 @@
         '<div class="pdp-cat">' + esc(catName(p.category)) + "</div>" +
         '<h1 class="pdp-title">' + esc(p.name) + "</h1>" +
         (p.tagline ? '<p class="pdp-tag">' + esc(p.tagline) + "</p>" : "") +
-        '<div class="price-box"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span>" +
-          (d ? '<span class="price-old">' + fmt(p.old_price) + "</span><span class=\"save\">وفّر <span dir=\"ltr\">" + d + "%</span></span>" : "") + "</div>" +
+        '<div class="price-box"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span></div>" +
         (p.description ? '<p class="pdp-desc">' + esc(p.description) + "</p>" : "") +
         (specs ? '<div class="specs"><h2>المواصفات</h2><dl>' + specs + "</dl></div>" : "") +
         '<div class="pdp-trust">' + trust + "</div>" +
@@ -238,8 +231,7 @@
     var pay = payLink(p);
     if (bar) {
       bar.innerHTML = '<div class="wrap buybar-inner">' +
-        '<div class="buybar-price"><span class="now">' + fmt(p.price) + " " + esc(DATA.shop.currency_label) + "</span>" +
-          (d ? '<span class="old">' + fmt(p.old_price) + "</span>" : "") + "</div>" +
+        '<div class="buybar-price"><span class="now">' + fmt(p.price) + " " + esc(DATA.shop.currency_label) + "</span></div>" +
         '<div class="buybar-actions">' +
           '<a class="btn btn-wa" href="' + esc(waLink(p)) + '" target="_blank" rel="noopener">' + ICON.wa + "اطلب على واتساب</a>" +
           (pay ? '<a class="btn btn-pay" href="' + esc(pay) + '" target="_blank" rel="noopener">ادفع</a>' : "") +
