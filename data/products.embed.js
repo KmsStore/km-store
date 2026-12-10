@@ -14,7 +14,7 @@ window.__SHOP_DATA__ = {
   },
   "shop": {
     "name": "KM Store",
-    "tagline": "إلكترونيات وأكسسوارات مختارة",
+    "tagline": "إلكترونيات وإكسسوارات",
     "currency_label": "ج.م",
     "whatsapp_number": "201065669822",
     "whatsapp_number_placeholder": false,
@@ -29,23 +29,6 @@ window.__SHOP_DATA__ = {
       "cta": "اتفرج على المنتجات",
       "image": "assets/img/products/hero.jpg"
     },
-    "trust": [
-      {
-        "icon": "truck",
-        "title": "توصيل سريع",
-        "text": "٢–٤ أيام لكل المحافظات"
-      },
-      {
-        "icon": "cash",
-        "title": "دفع عند الاستلام",
-        "text": "تدفع لما الأوردر يوصلك"
-      },
-      {
-        "icon": "return",
-        "title": "استبدال ١٤ يوم",
-        "text": "لو المنتج مش مناسب"
-      }
-    ],
     "placeholder_notes": {}
   },
   "categories": [

@@ -54,12 +54,6 @@
     var hay = norm(p.name + " " + (p.tagline || "") + " " + (p.description || "") + " " + catName(p.category));
     return norm(q).split(" ").every(function (w) { return hay.indexOf(w) !== -1; });
   }
-  function trustIcon(name) { return ICON[name] || ICON.truck; }
-  function trustHTML() {
-    return (DATA.shop.trust || []).map(function (t) {
-      return '<div class="trust-item">' + trustIcon(t.icon) + "<div><b>" + esc(t.title) + "</b><span>" + esc(t.text) + "</span></div></div>";
-    }).join("");
-  }
 
   /* ---------- كروت ---------- */
   function ratingHTML(p) {
@@ -93,7 +87,6 @@
       el.href = "https://wa.me/" + String(s.whatsapp_number || "").replace(/\D/g, "");
     });
     document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
-    document.querySelectorAll("[data-trust]").forEach(function (el) { el.innerHTML = trustHTML(); });
     document.querySelectorAll("[data-foot-cats]").forEach(function (el) {
       el.innerHTML = DATA.categories.map(function (c) {
         return '<li><a href="category.html?cat=' + encodeURIComponent(c.id) + '">' + esc(c.name) + "</a></li>";
@@ -200,7 +193,6 @@
       return '<div class="spec-row"><dt>' + esc(sp.label) + "</dt><dd>" + esc(sp.value) + "</dd></div>";
     }).join("");
 
-    var trust = trustHTML();
 
     if (host) host.innerHTML =
       '<div class="gallery">' +
@@ -216,7 +208,6 @@
         '<div class="price-box"><span class="price-now">' + fmt(p.price) + ' <span class="price-cur">' + esc(DATA.shop.currency_label) + "</span></span></div>" +
         (p.description ? '<p class="pdp-desc">' + esc(p.description) + "</p>" : "") +
         (specs ? '<div class="specs"><h2>المواصفات</h2><dl>' + specs + "</dl></div>" : "") +
-        '<div class="pdp-trust">' + trust + "</div>" +
       "</div>";
 
     var thumbs = host ? host.querySelectorAll(".thumb") : [];
