@@ -41,7 +41,7 @@
   function catName(id) { for (var i = 0; i < DATA.categories.length; i++) if (DATA.categories[i].id === id) return DATA.categories[i].name; return ""; }
   function waLink(p) {
     var n = String(DATA.shop.whatsapp_number || "").replace(/\D/g, "");
-    var t = "مرحبًا، عايز أطلب: " + p.name + " — " + money(p.price);
+    var t = "مرحبًا، عايز أطلب: " + p.name + (p.sku ? " (كود " + p.sku + ")" : "") + " — " + money(p.price);
     return "https://wa.me/" + n + "?text=" + encodeURIComponent(t);
   }
   function payLink(p) { return (p && p.payment_link) || (DATA.shop.payment && DATA.shop.payment.paymob_link) || ""; }
