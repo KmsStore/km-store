@@ -541,7 +541,7 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "3866",
       "manual": true,
-      "name": "سماعة Samsung F9 Pro Plus",
+      "name": "سماعة لاسلكية F9 Pro Plus",
       "category": "audio",
       "price": 370,
       "image": "assets/img/products/taager-3866.jpg",
@@ -549,7 +549,7 @@ window.__SHOP_DATA__ = {
         "assets/img/products/taager-3866.jpg"
       ],
       "tagline": "",
-      "description": "سماعة سامسونج F9 برو بلاس لاسلكية بعلبة شحن.",
+      "description": "سماعة لاسلكية F9 Pro Plus بعلبة شحن.",
       "specs": [
         {
           "label": "كود المنتج",
@@ -981,7 +981,7 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "12533",
       "manual": true,
-      "name": "سماعة Airpods M12",
+      "name": "سماعة لاسلكية M12",
       "category": "audio",
       "price": 320,
       "image": "assets/img/products/taager-12533.jpg",
@@ -989,7 +989,7 @@ window.__SHOP_DATA__ = {
         "assets/img/products/taager-12533.jpg"
       ],
       "tagline": "",
-      "description": "سماعة ايربودز M12 لاسلكية بعلبة شحن.",
+      "description": "سماعة لاسلكية M12 بعلبة شحن.",
       "specs": [
         {
           "label": "كود المنتج",
@@ -1003,7 +1003,7 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "12387",
       "manual": true,
-      "name": "متعقب بلوتوث AirTag",
+      "name": "متعقب بلوتوث للشنط والمفاتيح",
       "category": "accessories",
       "price": 545,
       "image": "assets/img/products/taager-12387.jpg",
