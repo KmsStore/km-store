@@ -282,6 +282,216 @@ window.__SHOP_DATA__ = {
           "value": "شحن سريع"
         }
       ]
+    },
+    {
+      "id": "tg-21747",
+      "sku": "EG0105030MBGS00",
+      "source": "taager",
+      "supplier_product_id": "21747",
+      "manual": true,
+      "name": "باور بانك فولتكس 10000 اسود",
+      "category": "power",
+      "price": 550,
+      "image": "assets/img/products/taager-powerbank-voltix-10000.jpg",
+      "gallery": [
+        "assets/img/products/taager-powerbank-voltix-10000.jpg"
+      ],
+      "tagline": "باور بانك فولتكس بسعة 10000 مللي أمبير، لون أسود.",
+      "description": "باور بانك فولتكس بسعة 10000 مللي أمبير بلون أسود، مع منفذ USB-C و PD للشحن. جاهز للاستخدام في الشنطة أو المكتب.",
+      "specs": [
+        {
+          "label": "السعة",
+          "value": "10000 مللي أمبير"
+        },
+        {
+          "label": "اللون",
+          "value": "أسود"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG0105030MBGS00"
+        }
+      ]
+    },
+    {
+      "id": "tg-21757",
+      "sku": "EG010103HLL06",
+      "source": "taager",
+      "supplier_product_id": "21757",
+      "manual": true,
+      "name": "حامل لاب توب اسود معدني قابل للطي",
+      "category": "accessories",
+      "price": 250,
+      "image": "assets/img/products/taager-laptop-stand-foldable.jpg",
+      "gallery": [
+        "assets/img/products/taager-laptop-stand-foldable.jpg"
+      ],
+      "tagline": "حامل لاب توب معدني أسود قابل للطي.",
+      "description": "حامل لاب توب معدني بلون أسود، قابل للطي، بزوايا متعددة لمساحة عمل أريح.",
+      "specs": [
+        {
+          "label": "المادة",
+          "value": "معدن"
+        },
+        {
+          "label": "اللون",
+          "value": "أسود"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG010103HLL06"
+        }
+      ]
+    },
+    {
+      "id": "tg-21601",
+      "sku": "EG010403CSA99",
+      "source": "taager",
+      "supplier_product_id": "21601",
+      "manual": true,
+      "name": "جهاز كشف الكاميرات المخفية",
+      "category": "accessories",
+      "price": 865,
+      "image": "assets/img/products/taager-hidden-camera-detector.jpg",
+      "gallery": [
+        "assets/img/products/taager-hidden-camera-detector.jpg"
+      ],
+      "tagline": "جهاز محمول لكشف الكاميرات المخفية.",
+      "description": "جهاز محمول لكشف الكاميرات المخفية، بمؤشرات إضاءة على الجهاز. حجم صغير ينفع تحمله معاك.",
+      "specs": [
+        {
+          "label": "النوع",
+          "value": "جهاز كشف محمول"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG010403CSA99"
+        }
+      ]
+    },
+    {
+      "id": "tg-20582",
+      "sku": "EG010401WSJA99",
+      "source": "taager",
+      "supplier_product_id": "20582",
+      "manual": true,
+      "name": "مكبر صوت بلوتوث لاسلكي محمول WSJAR L-025",
+      "category": "audio",
+      "price": 500,
+      "image": "assets/img/products/taager-bluetooth-speaker-wsjar-l025.jpg",
+      "gallery": [
+        "assets/img/products/taager-bluetooth-speaker-wsjar-l025.jpg"
+      ],
+      "tagline": "مكبر صوت بلوتوث محمول WSJAR موديل L-025.",
+      "description": "مكبر صوت بلوتوث لاسلكي محمول من WSJAR موديل L-025، بتصميم مربع وحزام للحمل.",
+      "specs": [
+        {
+          "label": "الموديل",
+          "value": "L-025"
+        },
+        {
+          "label": "النوع",
+          "value": "بلوتوث لاسلكي"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG010401WSJA99"
+        }
+      ]
+    },
+    {
+      "id": "tg-17389",
+      "sku": "EG010102RENB000",
+      "source": "taager",
+      "supplier_product_id": "17389",
+      "manual": true,
+      "name": "سماعة ايربودز رينو لون اسود ذهبي",
+      "category": "audio",
+      "price": 599,
+      "image": "assets/img/products/taager-earbuds-reno-black.jpg",
+      "gallery": [
+        "assets/img/products/taager-earbuds-reno-black.jpg"
+      ],
+      "tagline": "سماعة ايربودز رينو، أسود ذهبي.",
+      "description": "سماعة ايربودز رينو بلون أسود ذهبي، مع علبة شحن.",
+      "specs": [
+        {
+          "label": "اللون",
+          "value": "أسود ذهبي"
+        },
+        {
+          "label": "النوع",
+          "value": "ايربودز لاسلكية"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG010102RENB000"
+        }
+      ]
+    },
+    {
+      "id": "tg-17017",
+      "sku": "EG010102AG0000",
+      "source": "taager",
+      "supplier_product_id": "17017",
+      "manual": true,
+      "name": "سماعة جيمنج IRON PODS",
+      "category": "audio",
+      "price": 860,
+      "image": "assets/img/products/taager-gaming-earbuds-iron-pods.jpg",
+      "gallery": [
+        "assets/img/products/taager-gaming-earbuds-iron-pods.jpg"
+      ],
+      "tagline": "سماعة جيمنج IRON PODS بتصميم معدني.",
+      "description": "سماعة جيمنج IRON PODS بتصميم معدني وعلبة شحن بإضاءة.",
+      "specs": [
+        {
+          "label": "النوع",
+          "value": "سماعة جيمنج"
+        },
+        {
+          "label": "المادة",
+          "value": "معدن"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG010102AG0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-17452",
+      "sku": "EG0105030MJ3500",
+      "source": "taager",
+      "supplier_product_id": "17452",
+      "manual": true,
+      "name": "باور بانك الاسلكي ماجسيف MJ-35",
+      "category": "power",
+      "price": 1095,
+      "image": "assets/img/products/taager-magsafe-powerbank-mj35.jpg",
+      "gallery": [
+        "assets/img/products/taager-magsafe-powerbank-mj35.jpg"
+      ],
+      "tagline": "باور بانك لاسلكي ماجسيف MJ-35 بسعة 10000 مللي أمبير.",
+      "description": "باور بانك لاسلكي ماجسيف MJ-35 بسعة 10000 مللي أمبير وشحن 22.5 وات، مع حلقة حمل.",
+      "specs": [
+        {
+          "label": "السعة",
+          "value": "10000 مللي أمبير"
+        },
+        {
+          "label": "القدرة",
+          "value": "22.5 وات"
+        },
+        {
+          "label": "الشحن",
+          "value": "لاسلكي ماجسيف"
+        },
+        {
+          "label": "كود المنتج",
+          "value": "EG0105030MJ3500"
+        }
+      ]
     }
   ]
 };
