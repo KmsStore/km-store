@@ -53,6 +53,16 @@ window.__SHOP_DATA__ = {
       "id": "accessories",
       "name": "إكسسوارات",
       "image": "assets/img/products/cat-accessories.jpg"
+    },
+    {
+      "id": "gaming",
+      "name": "ألعاب",
+      "image": "assets/img/products/cat-gaming.jpg"
+    },
+    {
+      "id": "phones",
+      "name": "موبايلات",
+      "image": "assets/img/products/cat-phones.jpg"
     }
   ],
   "products": [
@@ -289,24 +299,16 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "21747",
       "manual": true,
-      "name": "باور بانك فولتكس 10000 اسود",
+      "name": "باور بانك 10,000 مللي أمبير",
       "category": "power",
       "price": 550,
-      "image": "assets/img/products/taager-powerbank-voltix-10000.jpg",
+      "image": "assets/img/products/taager-21747.jpg",
       "gallery": [
-        "assets/img/products/taager-powerbank-voltix-10000.jpg"
+        "assets/img/products/taager-21747.jpg"
       ],
-      "tagline": "باور بانك فولتكس بسعة 10000 مللي أمبير، لون أسود.",
-      "description": "باور بانك فولتكس بسعة 10000 مللي أمبير بلون أسود، مع منفذ USB-C و PD للشحن. جاهز للاستخدام في الشنطة أو المكتب.",
+      "tagline": "",
+      "description": "باور بانك 10,000 مللي أمبير لشحن موبايلك وانت بره البيت.",
       "specs": [
-        {
-          "label": "السعة",
-          "value": "10000 مللي أمبير"
-        },
-        {
-          "label": "اللون",
-          "value": "أسود"
-        },
         {
           "label": "كود المنتج",
           "value": "EG0105030MBGS00"
@@ -319,24 +321,16 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "21757",
       "manual": true,
-      "name": "حامل لاب توب اسود معدني قابل للطي",
+      "name": "حامل لاب توب معدني قابل للطي",
       "category": "accessories",
       "price": 250,
-      "image": "assets/img/products/taager-laptop-stand-foldable.jpg",
+      "image": "assets/img/products/taager-21757.jpg",
       "gallery": [
-        "assets/img/products/taager-laptop-stand-foldable.jpg"
+        "assets/img/products/taager-21757.jpg"
       ],
-      "tagline": "حامل لاب توب معدني أسود قابل للطي.",
-      "description": "حامل لاب توب معدني بلون أسود، قابل للطي، بزوايا متعددة لمساحة عمل أريح.",
+      "tagline": "",
+      "description": "حامل لاب توب معدني قابل للطي بيرفع اللاب لزاوية مريحة.",
       "specs": [
-        {
-          "label": "المادة",
-          "value": "معدن"
-        },
-        {
-          "label": "اللون",
-          "value": "أسود"
-        },
         {
           "label": "كود المنتج",
           "value": "EG010103HLL06"
@@ -352,17 +346,13 @@ window.__SHOP_DATA__ = {
       "name": "جهاز كشف الكاميرات المخفية",
       "category": "accessories",
       "price": 865,
-      "image": "assets/img/products/taager-hidden-camera-detector.jpg",
+      "image": "assets/img/products/taager-21601.jpg",
       "gallery": [
-        "assets/img/products/taager-hidden-camera-detector.jpg"
+        "assets/img/products/taager-21601.jpg"
       ],
-      "tagline": "جهاز محمول لكشف الكاميرات المخفية.",
-      "description": "جهاز محمول لكشف الكاميرات المخفية، بمؤشرات إضاءة على الجهاز. حجم صغير ينفع تحمله معاك.",
+      "tagline": "",
+      "description": "جهاز صغير بيكشف كاميرات المراقبة المخفية في الأوض والفنادق.",
       "specs": [
-        {
-          "label": "النوع",
-          "value": "جهاز كشف محمول"
-        },
         {
           "label": "كود المنتج",
           "value": "EG010403CSA99"
@@ -375,24 +365,16 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "20582",
       "manual": true,
-      "name": "مكبر صوت بلوتوث لاسلكي محمول WSJAR L-025",
+      "name": "مكبر صوت بلوتوث محمول WSJAR",
       "category": "audio",
       "price": 500,
-      "image": "assets/img/products/taager-bluetooth-speaker-wsjar-l025.jpg",
+      "image": "assets/img/products/taager-20582.jpg",
       "gallery": [
-        "assets/img/products/taager-bluetooth-speaker-wsjar-l025.jpg"
+        "assets/img/products/taager-20582.jpg"
       ],
-      "tagline": "مكبر صوت بلوتوث محمول WSJAR موديل L-025.",
-      "description": "مكبر صوت بلوتوث لاسلكي محمول من WSJAR موديل L-025، بتصميم مربع وحزام للحمل.",
+      "tagline": "",
+      "description": "مكبر صوت بلوتوث صغير تقدر تاخده معاك في أي مكان.",
       "specs": [
-        {
-          "label": "الموديل",
-          "value": "L-025"
-        },
-        {
-          "label": "النوع",
-          "value": "بلوتوث لاسلكي"
-        },
         {
           "label": "كود المنتج",
           "value": "EG010401WSJA99"
@@ -405,24 +387,16 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "17389",
       "manual": true,
-      "name": "سماعة ايربودز رينو لون اسود ذهبي",
+      "name": "سماعة ايربودز رينو - اسود",
       "category": "audio",
-      "price": 599,
-      "image": "assets/img/products/taager-earbuds-reno-black.jpg",
+      "price": 530,
+      "image": "assets/img/products/taager-17389.jpg",
       "gallery": [
-        "assets/img/products/taager-earbuds-reno-black.jpg"
+        "assets/img/products/taager-17389.jpg"
       ],
-      "tagline": "سماعة ايربودز رينو، أسود ذهبي.",
-      "description": "سماعة ايربودز رينو بلون أسود ذهبي، مع علبة شحن.",
+      "tagline": "",
+      "description": "سماعة ايربودز لاسلكية لون اسود بعلبة شحن.",
       "specs": [
-        {
-          "label": "اللون",
-          "value": "أسود ذهبي"
-        },
-        {
-          "label": "النوع",
-          "value": "ايربودز لاسلكية"
-        },
         {
           "label": "كود المنتج",
           "value": "EG010102RENB000"
@@ -435,24 +409,16 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "17017",
       "manual": true,
-      "name": "سماعة جيمنج IRON PODS",
+      "name": "سماعة جيمنج Iron Pods",
       "category": "audio",
       "price": 860,
-      "image": "assets/img/products/taager-gaming-earbuds-iron-pods.jpg",
+      "image": "assets/img/products/taager-17017.jpg",
       "gallery": [
-        "assets/img/products/taager-gaming-earbuds-iron-pods.jpg"
+        "assets/img/products/taager-17017.jpg"
       ],
-      "tagline": "سماعة جيمنج IRON PODS بتصميم معدني.",
-      "description": "سماعة جيمنج IRON PODS بتصميم معدني وعلبة شحن بإضاءة.",
+      "tagline": "",
+      "description": "سماعة جيمنج لاسلكية Iron Pods.",
       "specs": [
-        {
-          "label": "النوع",
-          "value": "سماعة جيمنج"
-        },
-        {
-          "label": "المادة",
-          "value": "معدن"
-        },
         {
           "label": "كود المنتج",
           "value": "EG010102AG0000"
@@ -465,31 +431,1031 @@ window.__SHOP_DATA__ = {
       "source": "taager",
       "supplier_product_id": "17452",
       "manual": true,
-      "name": "باور بانك الاسلكي ماجسيف MJ-35",
+      "name": "باور بانك مغناطيسي MJ-35",
       "category": "power",
       "price": 1095,
-      "image": "assets/img/products/taager-magsafe-powerbank-mj35.jpg",
+      "image": "assets/img/products/taager-17452.jpg",
       "gallery": [
-        "assets/img/products/taager-magsafe-powerbank-mj35.jpg"
+        "assets/img/products/taager-17452.jpg"
       ],
-      "tagline": "باور بانك لاسلكي ماجسيف MJ-35 بسعة 10000 مللي أمبير.",
-      "description": "باور بانك لاسلكي ماجسيف MJ-35 بسعة 10000 مللي أمبير وشحن 22.5 وات، مع حلقة حمل.",
+      "tagline": "",
+      "description": "باور بانك مغناطيسي بيتلزق في ظهر الموبايل ويشحنه لاسلكي.",
       "specs": [
-        {
-          "label": "السعة",
-          "value": "10000 مللي أمبير"
-        },
-        {
-          "label": "القدرة",
-          "value": "22.5 وات"
-        },
-        {
-          "label": "الشحن",
-          "value": "لاسلكي ماجسيف"
-        },
         {
           "label": "كود المنتج",
           "value": "EG0105030MJ3500"
+        }
+      ]
+    },
+    {
+      "id": "tg-17647",
+      "sku": "EG010301R36000",
+      "source": "taager",
+      "supplier_product_id": "17647",
+      "manual": true,
+      "name": "جهاز ألعاب فيديو R36",
+      "category": "gaming",
+      "price": 1790,
+      "image": "assets/img/products/taager-17647.jpg",
+      "gallery": [
+        "assets/img/products/taager-17647.jpg"
+      ],
+      "tagline": "",
+      "description": "جهاز ألعاب فيديو محمول R36 فيه ألعاب جاهزة.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010301R36000"
+        }
+      ]
+    },
+    {
+      "id": "tg-20631",
+      "sku": "EG010403WTFK99",
+      "source": "taager",
+      "supplier_product_id": "20631",
+      "manual": true,
+      "name": "طقم واكي توكي للأطفال (قطعتين)",
+      "category": "gaming",
+      "price": 1200,
+      "image": "assets/img/products/taager-20631.jpg",
+      "gallery": [
+        "assets/img/products/taager-20631.jpg"
+      ],
+      "tagline": "",
+      "description": "طقم واكي توكي للأطفال، قطعتين بيتكلموا بيهم من بعيد.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010403WTFK99"
+        }
+      ]
+    },
+    {
+      "id": "tg-20569",
+      "sku": "EG0103039F00",
+      "source": "taager",
+      "supplier_product_id": "20569",
+      "manual": true,
+      "name": "بروجيكتور واي فاي",
+      "category": "accessories",
+      "price": 2250,
+      "image": "assets/img/products/taager-20569.jpg",
+      "gallery": [
+        "assets/img/products/taager-20569.jpg"
+      ],
+      "tagline": "",
+      "description": "بروجيكتور واي فاي بتوصل بيه الموبايل وتعرض على الحيطة.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG0103039F00"
+        }
+      ]
+    },
+    {
+      "id": "tg-15693",
+      "sku": "EG010303WF00",
+      "source": "taager",
+      "supplier_product_id": "15693",
+      "manual": true,
+      "name": "بروجيكتور محمول 1080P",
+      "category": "accessories",
+      "price": 1995,
+      "image": "assets/img/products/taager-15693.jpg",
+      "gallery": [
+        "assets/img/products/taager-15693.jpg"
+      ],
+      "tagline": "",
+      "description": "بروجيكتور محمول بدقة 1080P للعرض في البيت أو الرحلات.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010303WF00"
+        }
+      ]
+    },
+    {
+      "id": "tg-3866",
+      "sku": "010102SAM906",
+      "source": "taager",
+      "supplier_product_id": "3866",
+      "manual": true,
+      "name": "سماعة Samsung F9 Pro Plus",
+      "category": "audio",
+      "price": 370,
+      "image": "assets/img/products/taager-3866.jpg",
+      "gallery": [
+        "assets/img/products/taager-3866.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة سامسونج F9 برو بلاس لاسلكية بعلبة شحن.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "010102SAM906"
+        }
+      ]
+    },
+    {
+      "id": "tg-17431",
+      "sku": "EG010301N321000",
+      "source": "taager",
+      "supplier_product_id": "17431",
+      "manual": true,
+      "name": "موبايل Nokia 3210 بشريحتين",
+      "category": "phones",
+      "price": 780,
+      "image": "assets/img/products/taager-17431.jpg",
+      "gallery": [
+        "assets/img/products/taager-17431.jpg"
+      ],
+      "tagline": "",
+      "description": "موبايل نوكيا 3210 بشريحتين، موديل كلاسيكي.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010301N321000"
+        }
+      ]
+    },
+    {
+      "id": "tg-17390",
+      "sku": "EG010102RENG000",
+      "source": "taager",
+      "supplier_product_id": "17390",
+      "manual": true,
+      "name": "سماعة ايربودز رينو - اسود ذهبي",
+      "category": "audio",
+      "price": 690,
+      "image": "assets/img/products/taager-17390.jpg",
+      "gallery": [
+        "assets/img/products/taager-17390.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة ايربودز لاسلكية لون اسود ذهبي بعلبة شحن.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010102RENG000"
+        }
+      ]
+    },
+    {
+      "id": "tg-16653",
+      "sku": "EG010503AMJ1000",
+      "source": "taager",
+      "supplier_product_id": "16653",
+      "manual": true,
+      "name": "باور بانك مغناطيسي 20,000 مللي أمبير",
+      "category": "power",
+      "price": 975,
+      "image": "assets/img/products/taager-16653.jpg",
+      "gallery": [
+        "assets/img/products/taager-16653.jpg"
+      ],
+      "tagline": "",
+      "description": "باور بانك مغناطيسي 20,000 مللي أمبير للشحن اللاسلكي.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010503AMJ1000"
+        }
+      ]
+    },
+    {
+      "id": "tg-16131",
+      "sku": "EG010401MS0000",
+      "source": "taager",
+      "supplier_product_id": "16131",
+      "manual": true,
+      "name": "سبيكر الدبدوب الكيوت",
+      "category": "audio",
+      "price": 425,
+      "image": "assets/img/products/taager-16131.jpg",
+      "gallery": [
+        "assets/img/products/taager-16131.jpg"
+      ],
+      "tagline": "",
+      "description": "سبيكر بلوتوث على شكل دبدوب كيوت، هدية للأطفال.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401MS0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-16130",
+      "sku": "EG010401SA0000",
+      "source": "taager",
+      "supplier_product_id": "16130",
+      "manual": true,
+      "name": "سبيكر رائد الفضاء",
+      "category": "audio",
+      "price": 550,
+      "image": "assets/img/products/taager-16130.jpg",
+      "gallery": [
+        "assets/img/products/taager-16130.jpg"
+      ],
+      "tagline": "",
+      "description": "سبيكر بلوتوث على شكل رائد فضاء، ديكور وسماعة في نفس الوقت.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401SA0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-16052",
+      "sku": "EG010102SO90B0",
+      "source": "taager",
+      "supplier_product_id": "16052",
+      "manual": true,
+      "name": "سماعة ساوند كور",
+      "category": "audio",
+      "price": 740,
+      "image": "assets/img/products/taager-16052.jpg",
+      "gallery": [
+        "assets/img/products/taager-16052.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة ساوند كور لاسلكية بعلبة شحن.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010102SO90B0"
+        }
+      ]
+    },
+    {
+      "id": "tg-15826",
+      "sku": "EG0104015IN10",
+      "source": "taager",
+      "supplier_product_id": "15826",
+      "manual": true,
+      "name": "سماعة بلوتوث وراديو 5 في 1",
+      "category": "audio",
+      "price": 700,
+      "image": "assets/img/products/taager-15826.jpg",
+      "gallery": [
+        "assets/img/products/taager-15826.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة بلوتوث فيها راديو و5 وظائف في جهاز واحد.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG0104015IN10"
+        }
+      ]
+    },
+    {
+      "id": "tg-15749",
+      "sku": "EG010401QGUN9",
+      "source": "taager",
+      "supplier_product_id": "15749",
+      "manual": true,
+      "name": "سبيكر مغناطيسي صغير",
+      "category": "audio",
+      "price": 420,
+      "image": "assets/img/products/taager-15749.jpg",
+      "gallery": [
+        "assets/img/products/taager-15749.jpg"
+      ],
+      "tagline": "",
+      "description": "سبيكر مغناطيسي صغير بيتلزق على أي حديدة.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401QGUN9"
+        }
+      ]
+    },
+    {
+      "id": "tg-15620",
+      "sku": "EG010403XLNE00",
+      "source": "taager",
+      "supplier_product_id": "15620",
+      "manual": true,
+      "name": "جرس باب ذكي بكاميرا HD",
+      "category": "accessories",
+      "price": 1195,
+      "image": "assets/img/products/taager-15620.jpg",
+      "gallery": [
+        "assets/img/products/taager-15620.jpg"
+      ],
+      "tagline": "",
+      "description": "جرس باب لاسلكي بكاميرا HD ورؤية ليلية، بتشوف مين على الباب من الموبايل.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010403XLNE00"
+        }
+      ]
+    },
+    {
+      "id": "tg-15451",
+      "sku": "EG010301HXACE4",
+      "source": "taager",
+      "supplier_product_id": "15451",
+      "manual": true,
+      "name": "موبايل ACE FE4 بشريحتين",
+      "category": "phones",
+      "price": 770,
+      "image": "assets/img/products/taager-15451.jpg",
+      "gallery": [
+        "assets/img/products/taager-15451.jpg"
+      ],
+      "tagline": "",
+      "description": "موبايل ACE FE4 كلاسيكي بشريحتين.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010301HXACE4"
+        }
+      ]
+    },
+    {
+      "id": "tg-15124",
+      "sku": "EG010601HX1m00",
+      "source": "taager",
+      "supplier_product_id": "15124",
+      "manual": true,
+      "name": "ايربودز وساعة ديزني",
+      "category": "audio",
+      "price": 655,
+      "image": "assets/img/products/taager-15124.jpg",
+      "gallery": [
+        "assets/img/products/taager-15124.jpg"
+      ],
+      "tagline": "",
+      "description": "ايربودز لاسلكية مع ساعة ديزني، طقم للأطفال.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010601HX1m00"
+        }
+      ]
+    },
+    {
+      "id": "tg-14965",
+      "sku": "EG010401HX0000",
+      "source": "taager",
+      "supplier_product_id": "14965",
+      "manual": true,
+      "name": "راديو كلاسيكي M123",
+      "category": "audio",
+      "price": 750,
+      "image": "assets/img/products/taager-14965.jpg",
+      "gallery": [
+        "assets/img/products/taager-14965.jpg"
+      ],
+      "tagline": "",
+      "description": "راديو كلاسيكي M123 بتصميم قديم وشكل أنيق.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401HX0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-14279",
+      "sku": "EG010501TC0000",
+      "source": "taager",
+      "supplier_product_id": "14279",
+      "manual": true,
+      "name": "شاحن USB-C سريع 120 واط",
+      "category": "power",
+      "price": 465,
+      "image": "assets/img/products/taager-14279.jpg",
+      "gallery": [
+        "assets/img/products/taager-14279.jpg"
+      ],
+      "tagline": "",
+      "description": "شاحن USB-C سريع 120 واط بتقنية GaN.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010501TC0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-14229",
+      "sku": "EG010703NK0000",
+      "source": "taager",
+      "supplier_product_id": "14229",
+      "manual": true,
+      "name": "جهاز ألعاب فيديو محمول",
+      "category": "gaming",
+      "price": 370,
+      "image": "assets/img/products/taager-14229.jpg",
+      "gallery": [
+        "assets/img/products/taager-14229.jpg"
+      ],
+      "tagline": "",
+      "description": "جهاز ألعاب فيديو محمول بيتوصل على التلفزيون.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010703NK0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-13978",
+      "sku": "EG010402PY0000",
+      "source": "taager",
+      "supplier_product_id": "13978",
+      "manual": true,
+      "name": "كاميرا تصوير صغيرة",
+      "category": "accessories",
+      "price": 490,
+      "image": "assets/img/products/taager-13978.jpg",
+      "gallery": [
+        "assets/img/products/taager-13978.jpg"
+      ],
+      "tagline": "",
+      "description": "كاميرا تصوير صغيرة الحجم.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010402PY0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-12697",
+      "sku": "EG010106AQZY99",
+      "source": "taager",
+      "supplier_product_id": "12697",
+      "manual": true,
+      "name": "خاتم التسبيح الالكتروني",
+      "category": "accessories",
+      "price": 650,
+      "image": "assets/img/products/taager-12697.jpg",
+      "gallery": [
+        "assets/img/products/taager-12697.jpg"
+      ],
+      "tagline": "",
+      "description": "خاتم تسبيح الكتروني بيعد التسبيح بدل العد في الإيد.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010106AQZY99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11385",
+      "sku": "EG010106ABKL99",
+      "source": "taager",
+      "supplier_product_id": "11385",
+      "manual": true,
+      "name": "طابعة ملصقات صغيرة محمولة",
+      "category": "accessories",
+      "price": 780,
+      "image": "assets/img/products/taager-11385.jpg",
+      "gallery": [
+        "assets/img/products/taager-11385.jpg"
+      ],
+      "tagline": "",
+      "description": "طابعة ملصقات صغيرة محمولة بتطبع من الموبايل.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010106ABKL99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11299",
+      "sku": "EG010101GAKL99",
+      "source": "taager",
+      "supplier_product_id": "11299",
+      "manual": true,
+      "name": "ساعة سمارت A56 Plus",
+      "category": "watches",
+      "price": 975,
+      "image": "assets/img/products/taager-11299.jpg",
+      "gallery": [
+        "assets/img/products/taager-11299.jpg"
+      ],
+      "tagline": "",
+      "description": "ساعة سمارت A56 Plus بشاشة كبيرة.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010101GAKL99"
+        }
+      ]
+    },
+    {
+      "id": "tg-13602",
+      "sku": "EG010206WB0000",
+      "source": "taager",
+      "supplier_product_id": "13602",
+      "manual": true,
+      "name": "عرض قطعتين طابعة ملصقات",
+      "category": "accessories",
+      "price": 1700,
+      "image": "assets/img/products/taager-13602.jpg",
+      "gallery": [
+        "assets/img/products/taager-13602.jpg"
+      ],
+      "tagline": "",
+      "description": "عرض قطعتين طابعة ملصقات صغيرة محمولة.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010206WB0000"
+        }
+      ]
+    },
+    {
+      "id": "tg-12533",
+      "sku": "EG010102VCNK99",
+      "source": "taager",
+      "supplier_product_id": "12533",
+      "manual": true,
+      "name": "سماعة Airpods M12",
+      "category": "audio",
+      "price": 320,
+      "image": "assets/img/products/taager-12533.jpg",
+      "gallery": [
+        "assets/img/products/taager-12533.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة ايربودز M12 لاسلكية بعلبة شحن.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010102VCNK99"
+        }
+      ]
+    },
+    {
+      "id": "tg-12387",
+      "sku": "EG010106ASBU99",
+      "source": "taager",
+      "supplier_product_id": "12387",
+      "manual": true,
+      "name": "متعقب بلوتوث AirTag",
+      "category": "accessories",
+      "price": 545,
+      "image": "assets/img/products/taager-12387.jpg",
+      "gallery": [
+        "assets/img/products/taager-12387.jpg"
+      ],
+      "tagline": "",
+      "description": "متعقب بلوتوث بيتعلق في المفاتيح أو الشنطة وتلاقيه من الموبايل.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010106ASBU99"
+        }
+      ]
+    },
+    {
+      "id": "tg-12132",
+      "sku": "EG010401XLU99",
+      "source": "taager",
+      "supplier_product_id": "12132",
+      "manual": true,
+      "name": "سبيكر Trendy G",
+      "category": "audio",
+      "price": 600,
+      "image": "assets/img/products/taager-12132.jpg",
+      "gallery": [
+        "assets/img/products/taager-12132.jpg"
+      ],
+      "tagline": "",
+      "description": "سبيكر بلوتوث Trendy G صغير الحجم.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401XLU99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11806",
+      "sku": "EG010301AVOY99",
+      "source": "taager",
+      "supplier_product_id": "11806",
+      "manual": true,
+      "name": "موبايل صغير بشريحتين",
+      "category": "phones",
+      "price": 2250,
+      "image": "assets/img/products/taager-11806.jpg",
+      "gallery": [
+        "assets/img/products/taager-11806.jpg"
+      ],
+      "tagline": "",
+      "description": "موبايل صغير الحجم بشريحتين.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010301AVOY99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11610",
+      "sku": "EG010105DHAI99",
+      "source": "taager",
+      "supplier_product_id": "11610",
+      "manual": true,
+      "name": "اباجورة وشاحن لاسلكي",
+      "category": "power",
+      "price": 700,
+      "image": "assets/img/products/taager-11610.jpg",
+      "gallery": [
+        "assets/img/products/taager-11610.jpg"
+      ],
+      "tagline": "",
+      "description": "اباجورة وشاحن لاسلكي في جهاز واحد.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010105DHAI99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11612",
+      "sku": "EG010504AJDI99",
+      "source": "taager",
+      "supplier_product_id": "11612",
+      "manual": true,
+      "name": "شاحن لاسلكي 5 في 1 بشكل عربية",
+      "category": "power",
+      "price": 1630,
+      "image": "assets/img/products/taager-11612.jpg",
+      "gallery": [
+        "assets/img/products/taager-11612.jpg"
+      ],
+      "tagline": "",
+      "description": "شاحن لاسلكي 5 في 1 على شكل عربية.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010504AJDI99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11300",
+      "sku": "EG010101GPKL99",
+      "source": "taager",
+      "supplier_product_id": "11300",
+      "manual": true,
+      "name": "ساعة Haino Teko HW9 Mini",
+      "category": "watches",
+      "price": 870,
+      "image": "assets/img/products/taager-11300.jpg",
+      "gallery": [
+        "assets/img/products/taager-11300.jpg"
+      ],
+      "tagline": "",
+      "description": "ساعة Haino Teko HW9 Mini سمارت واتش.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010101GPKL99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11161",
+      "sku": "EG010503PBOQ99",
+      "source": "taager",
+      "supplier_product_id": "11161",
+      "manual": true,
+      "name": "باور بانك Joyroom 10,000 مللي أمبير",
+      "category": "power",
+      "price": 960,
+      "image": "assets/img/products/taager-11161.jpg",
+      "gallery": [
+        "assets/img/products/taager-11161.jpg"
+      ],
+      "tagline": "",
+      "description": "باور بانك Joyroom 10,000 مللي أمبير بكابل Lightning ومنفذ USB-A.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010503PBOQ99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11147",
+      "sku": "EG010101QAZX99",
+      "source": "taager",
+      "supplier_product_id": "11147",
+      "manual": true,
+      "name": "ساعة T900 Ultra 2",
+      "category": "watches",
+      "price": 370,
+      "image": "assets/img/products/taager-11147.jpg",
+      "gallery": [
+        "assets/img/products/taager-11147.jpg"
+      ],
+      "tagline": "",
+      "description": "ساعة T900 Ultra 2 سمارت واتش.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010101QAZX99"
+        }
+      ]
+    },
+    {
+      "id": "tg-11025",
+      "sku": "EG010401JBLI99",
+      "source": "taager",
+      "supplier_product_id": "11025",
+      "manual": true,
+      "name": "سبيكر كاريوكي مع 2 مايك",
+      "category": "audio",
+      "price": 580,
+      "image": "assets/img/products/taager-11025.jpg",
+      "gallery": [
+        "assets/img/products/taager-11025.jpg"
+      ],
+      "tagline": "",
+      "description": "سبيكر كاريوكي مع 2 مايك هدية، للغناء في البيت.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401JBLI99"
+        }
+      ]
+    },
+    {
+      "id": "tg-10655",
+      "sku": "EG010106ZNPM99",
+      "source": "taager",
+      "supplier_product_id": "10655",
+      "manual": true,
+      "name": "دراع ألعاب 500 لعبة",
+      "category": "gaming",
+      "price": 610,
+      "image": "assets/img/products/taager-10655.jpg",
+      "gallery": [
+        "assets/img/products/taager-10655.jpg"
+      ],
+      "tagline": "",
+      "description": "دراع ألعاب الترند فيه 500 لعبة.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010106ZNPM99"
+        }
+      ]
+    },
+    {
+      "id": "tg-10590",
+      "sku": "EG010106ZNXM99",
+      "source": "taager",
+      "supplier_product_id": "10590",
+      "manual": true,
+      "name": "اتاري نينتندو بذراعين",
+      "category": "gaming",
+      "price": 630,
+      "image": "assets/img/products/taager-10590.jpg",
+      "gallery": [
+        "assets/img/products/taager-10590.jpg"
+      ],
+      "tagline": "",
+      "description": "اتاري نينتندو بذراعين، ألعاب قديمة على التلفزيون.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010106ZNXM99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9742",
+      "sku": "EG010503PCOV99",
+      "source": "taager",
+      "supplier_product_id": "9742",
+      "manual": true,
+      "name": "باور بانك لاسلكي Earldom 15 واط",
+      "category": "power",
+      "price": 800,
+      "image": "assets/img/products/taager-9742.jpg",
+      "gallery": [
+        "assets/img/products/taager-9742.jpg"
+      ],
+      "tagline": "",
+      "description": "باور بانك مغناطيسي لاسلكي Earldom 15 واط.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010503PCOV99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9727",
+      "sku": "EG010203VIDP99",
+      "source": "taager",
+      "supplier_product_id": "9727",
+      "manual": true,
+      "name": "سماعة رقبة Celebrat",
+      "category": "audio",
+      "price": 675,
+      "image": "assets/img/products/taager-9727.jpg",
+      "gallery": [
+        "assets/img/products/taager-9727.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة رقبة لاسلكية Celebrat بشريط مغناطيسي.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010203VIDP99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9723",
+      "sku": "EG010203VIDV99",
+      "source": "taager",
+      "supplier_product_id": "9723",
+      "manual": true,
+      "name": "سماعة رقبة VIDVIE BT859",
+      "category": "audio",
+      "price": 420,
+      "image": "assets/img/products/taager-9723.jpg",
+      "gallery": [
+        "assets/img/products/taager-9723.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة رقبة لاسلكية VIDVIE BT859.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010203VIDV99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9726",
+      "sku": "EG010502CHAR99",
+      "source": "taager",
+      "supplier_product_id": "9726",
+      "manual": true,
+      "name": "كابل شحن Joyroom 3 متر",
+      "category": "accessories",
+      "price": 300,
+      "image": "assets/img/products/taager-9726.jpg",
+      "gallery": [
+        "assets/img/products/taager-9726.jpg"
+      ],
+      "tagline": "",
+      "description": "كابل شحن سريع Joyroom من Type-C إلى Lightning بطول 3 متر.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010502CHAR99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9715",
+      "sku": "EG010501ANKE99",
+      "source": "taager",
+      "supplier_product_id": "9715",
+      "manual": true,
+      "name": "شاحن Anker Nano 20 واط",
+      "category": "power",
+      "price": 600,
+      "image": "assets/img/products/taager-9715.jpg",
+      "gallery": [
+        "assets/img/products/taager-9715.jpg"
+      ],
+      "tagline": "",
+      "description": "شاحن Anker Nano 20 واط صغير الحجم.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010501ANKE99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9577",
+      "sku": "EG010401AQWE99",
+      "source": "taager",
+      "supplier_product_id": "9577",
+      "manual": true,
+      "name": "راديو مصحف ناطق 16 جيجا",
+      "category": "audio",
+      "price": 575,
+      "image": "assets/img/products/taager-9577.jpg",
+      "gallery": [
+        "assets/img/products/taager-9577.jpg"
+      ],
+      "tagline": "",
+      "description": "راديو مصحف ناطق 16 جيجا.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010401AQWE99"
+        }
+      ]
+    },
+    {
+      "id": "tg-9255",
+      "sku": "EG010102AABB99",
+      "source": "taager",
+      "supplier_product_id": "9255",
+      "manual": true,
+      "name": "سماعة Joyroom JR-T03S Pro",
+      "category": "audio",
+      "price": 330,
+      "image": "assets/img/products/taager-9255.jpg",
+      "gallery": [
+        "assets/img/products/taager-9255.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة Joyroom JR-T03S Pro لاسلكية.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "EG010102AABB99"
+        }
+      ]
+    },
+    {
+      "id": "tg-3263",
+      "sku": "010102M5EA06",
+      "source": "taager",
+      "supplier_product_id": "3263",
+      "manual": true,
+      "name": "سماعة ايربودز M5",
+      "category": "audio",
+      "price": 420,
+      "image": "assets/img/products/taager-3263.jpg",
+      "gallery": [
+        "assets/img/products/taager-3263.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة ايربودز M5 لاسلكية بعلبة شحن.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "010102M5EA06"
+        }
+      ]
+    },
+    {
+      "id": "tg-2943",
+      "sku": "010101FK8814",
+      "source": "taager",
+      "supplier_product_id": "2943",
+      "manual": true,
+      "name": "ساعة FK88",
+      "category": "watches",
+      "price": 800,
+      "image": "assets/img/products/taager-2943.jpg",
+      "gallery": [
+        "assets/img/products/taager-2943.jpg"
+      ],
+      "tagline": "",
+      "description": "ساعة FK88 سمارت واتش.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "010101FK8814"
+        }
+      ]
+    },
+    {
+      "id": "tg-956",
+      "sku": "01RBQP06",
+      "source": "taager",
+      "supplier_product_id": "956",
+      "manual": true,
+      "name": "سماعة Buds Q Pro",
+      "category": "audio",
+      "price": 235,
+      "image": "assets/img/products/taager-956.jpg",
+      "gallery": [
+        "assets/img/products/taager-956.jpg"
+      ],
+      "tagline": "",
+      "description": "سماعة Buds Q Pro لاسلكية بعلبة شحن.",
+      "specs": [
+        {
+          "label": "كود المنتج",
+          "value": "01RBQP06"
         }
       ]
     }
