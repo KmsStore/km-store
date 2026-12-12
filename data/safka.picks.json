@@ -1,15 +1,75 @@
 {
-  "_readme": "المنتجات اللي انت اخترتها بنفسك من كتالوج صفقة. المزامنة بتنشر اللي في الملف ده بس. كل سطر: { id: معرف المنتج في صفقة أو barcode، واختياري price لو عايز سعر مختلف، و category لو عايز تحدد القسم }.",
+  "_readme": "المنتجات اللي انت اخترتها بنفسك من كتالوج صفقة. المزامنة بتنشر اللي في الملف ده بس. كل سطر: { id: معرف المنتج في صفقة أو barcode، واختياري price لو عايز سعر مختلف، و category لو عايز تحدد القسم }. الأسعار هنا هي سعر البيع المقترح من صفقة لكل منتج (price لكل منتج).",
   "products": [
-    { "id": "68e98a7fd7c301f205b6d68a", "barcode": "INAa9j4", "category": "power", "name": "باور بانك 3x1 ديجتال" },
-    { "id": "6a3c6797b2dfdec2ecb4145d", "barcode": "wm2cS7U", "category": "accessories", "name": "كيبورد لاسلكي ذكي 3×1 للتحكم الكامل" },
-    { "id": "6a7ca6f642d4b8fe405fb58d", "barcode": "gL7REVx", "category": "power", "name": "الشاحن الآمن الذكي – smart safe charger" },
-    { "id": "67c9f72af55a506a866b5c92", "barcode": "Ozm5lJ2", "category": "power", "name": "شاحن سيارة رباعي - سحب تلقائي" },
-    { "id": "68ad0cd3c3315c9e3d9c1fad", "barcode": "WUszLBZ", "category": "accessories", "name": "حامل موبايل سبيكر 3x1" },
-    { "id": "6a897998b025430898b643d2", "barcode": "ZD6POLd", "category": "power", "name": "كشاف فلاش ماكس المغناطيس" },
-    { "id": "6b01841eb891214eda7a7bed", "barcode": "eZ3Ct8Y", "category": "power", "name": "مشترك كهرباء الحائط الذكي 7×1" },
-    { "id": "6a257713f6c8815f8dfab84c", "barcode": "E9kivpj", "category": "power", "name": "كابل الشحن الذكي 2x1 المغناطيسي" },
-    { "id": "68ad161fc3315c9e3d9c553f", "barcode": "a7Powl6", "category": "accessories", "name": "حامل موبايل مغناطيسي بالشفط 4×1" },
-    { "id": "6af44991eba2187ec461f927", "barcode": "KCE3i8b", "category": "power", "name": "دواية لمبة لاسلكية بالريموت" }
+    {
+      "id": "68e98a7fd7c301f205b6d68a",
+      "barcode": "INAa9j4",
+      "category": "power",
+      "name": "باور بانك 3x1 ديجتال",
+      "price": 900
+    },
+    {
+      "id": "6a3c6797b2dfdec2ecb4145d",
+      "barcode": "wm2cS7U",
+      "category": "accessories",
+      "name": "كيبورد لاسلكي ذكي 3×1 للتحكم الكامل",
+      "price": 500
+    },
+    {
+      "id": "6a7ca6f642d4b8fe405fb58d",
+      "barcode": "gL7REVx",
+      "category": "power",
+      "name": "الشاحن الآمن الذكي – smart safe charger",
+      "price": 700
+    },
+    {
+      "id": "67c9f72af55a506a866b5c92",
+      "barcode": "Ozm5lJ2",
+      "category": "power",
+      "name": "شاحن سيارة رباعي - سحب تلقائي",
+      "price": 600
+    },
+    {
+      "id": "68ad0cd3c3315c9e3d9c1fad",
+      "barcode": "WUszLBZ",
+      "category": "accessories",
+      "name": "حامل موبايل سبيكر 3x1",
+      "price": 550
+    },
+    {
+      "id": "6a897998b025430898b643d2",
+      "barcode": "ZD6POLd",
+      "category": "power",
+      "name": "كشاف فلاش ماكس المغناطيس",
+      "price": 350
+    },
+    {
+      "id": "6b01841eb891214eda7a7bed",
+      "barcode": "eZ3Ct8Y",
+      "category": "power",
+      "name": "مشترك كهرباء الحائط الذكي 7×1",
+      "price": 350
+    },
+    {
+      "id": "6a257713f6c8815f8dfab84c",
+      "barcode": "E9kivpj",
+      "category": "power",
+      "name": "كابل الشحن الذكي 2x1 المغناطيسي",
+      "price": 350
+    },
+    {
+      "id": "68ad161fc3315c9e3d9c553f",
+      "barcode": "a7Powl6",
+      "category": "accessories",
+      "name": "حامل موبايل مغناطيسي بالشفط 4×1",
+      "price": 250
+    },
+    {
+      "id": "6af44991eba2187ec461f927",
+      "barcode": "KCE3i8b",
+      "category": "power",
+      "name": "دواية لمبة لاسلكية بالريموت",
+      "price": 400
+    }
   ]
 }
