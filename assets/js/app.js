@@ -70,7 +70,10 @@
       "</div>" +
       '<div class="card-body">' +
         '<div class="card-name">' + esc(p.name) + "</div>" +
-        ratingHTML(p) + priceHTML(p) +
+        ratingHTML(p) +
+        '<div class="card-buy">' + priceHTML(p) +
+          '<span class="card-wa" role="button" tabindex="0" aria-label="اطلب على واتساب" data-wa-card="' + esc(waLink(p)) + '">' + ICON.wa + "</span>" +
+        "</div>" +
       "</div></a>";
   }
   function gridHTML(list) { return list.map(cardHTML).join(""); }
@@ -237,6 +240,25 @@
   }
 
   /* ---------- الثيم ---------- */
+  /* ---------- زرار واتساب جوه الكارت ---------- */
+  function cardWa() {
+    function open(el, e) {
+      var url = el.getAttribute("data-wa-card");
+      if (!url) return;
+      e.preventDefault(); e.stopPropagation();
+      window.open(url, "_blank", "noopener");
+    }
+    document.addEventListener("click", function (e) {
+      var el = e.target && e.target.closest ? e.target.closest("[data-wa-card]") : null;
+      if (el) open(el, e);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter" && e.key !== " " && e.key !== "Spacebar") return;
+      var el = e.target && e.target.closest ? e.target.closest("[data-wa-card]") : null;
+      if (el) open(el, e);
+    });
+  }
+
   function theme() {
     var btn = document.getElementById("themeToggle");
     var root = document.documentElement;
@@ -288,6 +310,7 @@
     });
   }
 
+  cardWa();
   theme();
   loadData().then(function (d) { DATA = d; boot(); })
     .catch(function () {
