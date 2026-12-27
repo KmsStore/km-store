@@ -312,7 +312,14 @@
 
   cardWa();
   theme();
-  loadData().then(function (d) { DATA = d; boot(); })
+  loadData().then(function (d) {
+    // المنتجات اللي عليها hidden: true مش بتظهر في المتجر خالص،
+    // لكنها بتفضل في data/products.json بكل بياناتها عشان ترجع بسهولة.
+    if (d && Array.isArray(d.products)) {
+      d.products = d.products.filter(function (p) { return p.hidden !== true; });
+    }
+    DATA = d; boot();
+  })
     .catch(function () {
       var h = document.getElementById("pdp") || document.getElementById("grid");
       if (h) h.innerHTML = '<p class="empty">تعذّر تحميل بيانات المنتجات.</p>';
